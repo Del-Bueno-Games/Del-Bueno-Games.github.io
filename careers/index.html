@@ -20,47 +20,35 @@
         <section id="careers" class="section" aria-labelledby="careers-title">
             <h2 id="careers-title">Careers</h2>
             <div class="panel panel-careers">
-                <p>We're a small independent studio from Buenos Aires, and everyone who joins shapes the games we make. Below are our open roles. If none of them fits but you'd like to work with us, send an open application.</p>
+                <p>We're a small independent studio from Buenos Aires, and everyone who joins shapes the games we make. We don't have any open roles right now, but if you'd like to work with us, send an open application.</p>
+                <!--
+                To open a position, add this inside the panel, before the form. One block per position:
                 <div class="jobs">
-                    <h3>Open positions</h3>
-                    <!-- One block per position. To add one: copy a block, change the h4 title (the position name: the Apply buttons and the form select read it from there) and the texts, and add an option with the same name to the select below. To close one, delete the block and its option. -->
-                    <article class="job" lang="es">
-                        <h4>Lead Artist</h4>
-                        <p class="job-meta">Remoto · Part time · 4 meses, con posibilidad de continuar</p>
-                        <a class="btn-apply" href="#apply" lang="en">Apply</a>
-                        <p>Del Bueno Games es un estudio independiente de Buenos Aires. Estamos haciendo Farol Criollo, un city builder cooperativo ambientado en Latinoamérica, con un estilo semi realista estilizado (como Anno 1800 o Manor Lords) y una identidad local fuerte: pueblos humildes, villas y calles argentinas de todos los días.</p>
-                        <p>Buscamos a la persona que se haga cargo del arte del juego: el equivalente en arte a nuestro programador líder.</p>
-                        <h5>Qué vas a hacer</h5>
+                    <h3>Section title</h3>
+                    <article class="job">
+                        <h4>Position name</h4>
+                        <p class="job-meta">Modality · Hours · Duration</p>
+                        <a class="btn-apply" href="#apply">Apply</a>
+                        <p>About the studio and the role.</p>
+                        <h5>What you will do</h5>
                         <ul>
-                            <li>Definir la dirección de arte: paleta, luz, estilo y nivel de detalle.</li>
-                            <li>Hacer de 5 a 8 ilustraciones clave del juego, por ejemplo: un pueblo humilde al atardecer, una villa de noche, ese mismo barrio ya urbanizado y una vista general de la ciudad.</li>
-                            <li>Hacer hojas de concepto de edificios: casas, villa, comercio, industria y comisaría.</li>
-                            <li>Hacer una ilustración de la pantalla de juego con la interfaz, mostrando cómo se ve una partida.</li>
-                            <li>Hacer una imagen principal para la presentación del juego.</li>
-                            <li>Manejar el presupuesto de arte: decidir en qué se invierte y, si hace falta, elegir y encargar trabajos a otros artistas.</li>
-                            <li>No incluye modelado 3D: el trabajo es dirección de arte e ilustración.</li>
+                            <li>Task.</li>
                         </ul>
-                        <h5>Condiciones</h5>
+                        <h5>Conditions</h5>
                         <ul>
-                            <li>Duración: 4 meses, part time, con posibilidad de continuar.</li>
-                            <li>Fecha de inicio: a convenir.</li>
-                            <li>Pago: mensual como freelance, a convenir según experiencia.</li>
-                            <li>Modalidad: remoto.</li>
-                            <li>Los derechos del arte quedan para el estudio, y vas a poder mostrarlo en tu portfolio una vez que el juego se anuncie.</li>
+                            <li>Condition.</li>
                         </ul>
-                        <h5>Qué buscamos</h5>
+                        <h5>What we look for</h5>
                         <ul>
-                            <li>Portfolio con trabajos de ambientación o escenarios.</li>
-                            <li>Manejo de estilo semi realista estilizado, con referencias como Anno 1800 o Manor Lords.</li>
-                            <li>Experiencia manejando presupuestos o coordinando a otros artistas.</li>
-                            <li>Que te guste mostrar Argentina tal como es: el barrio, el conurbano, la luz de la tarde.</li>
-                            <li>Plus: experiencia en videojuegos.</li>
+                            <li>Requirement.</li>
                         </ul>
-                        <h5>Cómo postularte</h5>
-                        <p>Mandanos el link a tu portfolio por el formulario. En el mensaje contanos tu pretensión mensual y tu disponibilidad.</p>
-                        <a class="btn-apply" href="#apply" lang="en">Apply</a>
+                        <h5>How to apply</h5>
+                        <p>Instructions.</p>
+                        <a class="btn-apply" href="#apply">Apply</a>
                     </article>
                 </div>
+                The h4 is the position name: the Apply buttons and the form select read it from there. Add an option with the same name to the select below. To close a position, delete its block and its option.
+                -->
                 <form id="apply" class="contact-form" action="https://script.google.com/macros/s/AKfycbwpDi107hpgzn3h32MG_jerOkLigRV9ItebDQZ9Th3B-QbZqj8rZuU2F3XIpagCHj1gHg/exec" method="post" accept-charset="utf-8">
                     <input type="hidden" name="form" value="careers">
                     <div class="form-grid">
@@ -75,11 +63,9 @@
                     </div>
                     <label class="field">
                         <span>Position</span>
-                        <!-- Keep one option per position block above (same name). Without JavaScript this list is used as is; with it, careers.js adds any missing one and warns in the console. The script that receives the form does not know the list. -->
+                        <!-- Keep one option per position block (same name), before the general one. Without JavaScript this list is used as is; with it, careers.js adds any missing one and warns in the console. The script that receives the form does not know the list. -->
                         <select name="position" required>
-                            <option value="" selected disabled>Select a position</option>
-                            <option value="Lead Artist">Lead Artist</option>
-                            <option value="Open application" data-general>Open application</option>
+                            <option value="Open application" data-general selected>Open application</option>
                         </select>
                     </label>
                     <label class="field">
